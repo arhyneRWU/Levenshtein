@@ -68,7 +68,7 @@ struct MinEditDistPersistant {
 
     MinEditDistPersistant(int max, int *buffer): max(max), buffer(buffer){}
 
-    ~MinEditDistPersistant(){ delete this->buffer; }
+    ~MinEditDistPersistant(){ delete[] this->buffer; }
 };
 
 [[maybe_unused]]

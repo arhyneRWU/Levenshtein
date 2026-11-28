@@ -85,7 +85,7 @@ struct MinSimilarityTPersistant {
 
     MinSimilarityTPersistant(double similarity, int *buffer): p(similarity), buffer(buffer){}
 
-    ~MinSimilarityTPersistant(){ delete this->buffer; }
+    ~MinSimilarityTPersistant(){ delete[] this->buffer; }
 };
 
 /// Converts minimum allowed similarity to maximum allowed number of edits for a given string length.
